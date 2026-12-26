@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小注阅读</title>
+<link rel="stylesheet" href="./tool-window.css">
+<link rel="stylesheet" href="./window-chrome.css">
+<link rel="stylesheet" href="./reader-app.css">
+<body class="xz-library reader-app">
+  <header class="xz-chrome">
+    <div class="xz-tabs" role="tablist" aria-label="打开的文档"></div>
+    <div class="xz-controls">
+      <button class="xz-control" type="button" data-action="minimize" aria-label="最小化"><img class="xz-icon" src="./window-assets/minimize.svg" alt=""></button>
+      <button class="xz-control" type="button" data-action="maximize" aria-label="最大化或还原"><img class="xz-icon" src="./window-assets/maximize.svg" alt=""></button>
+      <button class="xz-control" type="button" data-action="close" aria-label="关闭"><img class="xz-icon" src="./window-assets/close.svg" alt=""></button>
+    </div>
+  </header>
+  <main class="xz-surface" id="surface"></main>
+  <p class="reader-status" id="status" role="status"></p>
+  <script type="module" src="./reader-app.mjs"></script>
+</body>
+</html>

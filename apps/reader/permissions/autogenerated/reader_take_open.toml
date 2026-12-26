@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reader-take-open"
+description = "Enables the reader_take_open command without any pre-configured scope."
+commands.allow = ["reader_take_open"]
+
+[[permission]]
+identifier = "deny-reader-take-open"
+description = "Denies the reader_take_open command without any pre-configured scope."
+commands.deny = ["reader_take_open"]

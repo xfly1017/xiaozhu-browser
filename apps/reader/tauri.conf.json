@@ -1,0 +1,19 @@
+{
+  "productName": "小注阅读",
+  "version": "0.1.0",
+  "identifier": "com.xiaozhu.reader",
+  "build": {
+    "frontendDist": "../../droplet"
+  },
+  "app": {
+    "windows": [],
+    "withGlobalTauri": true,
+    "security": {
+      "capabilities": ["reader"]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": ["icons/icon.ico"]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "identifier": "reader",
+  "description": "小注阅读独立窗口",
+  "windows": ["reader"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:window:allow-start-dragging",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-is-maximized",
+    "core:window:allow-close",
+    "core:window:allow-destroy",
+    "allow-reader-bootstrap",
+    "allow-reader-take-open",
+    "allow-reader-pick",
+    "allow-reader-read-file",
+    "allow-reader-write-xmind",
+    "allow-reader-save-copy",
+    "allow-reader-mind-assets",
+    "allow-reader-storage-set",
+    "allow-reader-recent-update",
+    "allow-reader-recent-remove",
+    "allow-reader-default-settings"
+  ]
+}

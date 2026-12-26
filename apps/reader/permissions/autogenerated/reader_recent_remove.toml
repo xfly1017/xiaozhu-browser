@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reader-recent-remove"
+description = "Enables the reader_recent_remove command without any pre-configured scope."
+commands.allow = ["reader_recent_remove"]
+
+[[permission]]
+identifier = "deny-reader-recent-remove"
+description = "Denies the reader_recent_remove command without any pre-configured scope."
+commands.deny = ["reader_recent_remove"]

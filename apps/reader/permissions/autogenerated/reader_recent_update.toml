@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reader-recent-update"
+description = "Enables the reader_recent_update command without any pre-configured scope."
+commands.allow = ["reader_recent_update"]
+
+[[permission]]
+identifier = "deny-reader-recent-update"
+description = "Denies the reader_recent_update command without any pre-configured scope."
+commands.deny = ["reader_recent_update"]
